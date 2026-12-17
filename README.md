@@ -5,9 +5,9 @@
 
 
 ###  Performance by task
- Create and assign an auto-labeling policy
- Create a custom sensitive information type
- Create and publish a sensitivity label
- Create a DLP policy
+Create and assign an auto-labeling policy<br>
+Create a custom sensitive information type<br>
+Create and publish a sensitivity label<br>
+Create a DLP policy<br>
 
 
