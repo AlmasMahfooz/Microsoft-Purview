@@ -22,4 +22,6 @@ SIT is used in<br>
 5.Auto-labeling policies<br>
 6.Microsoft Priva<br>
 
+<a href="https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about">SIT Short Video</a>
+
 
