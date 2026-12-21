@@ -14,11 +14,12 @@ Create a DLP policy<br>
 ### Create a custom sensitive information type (SIT)
 SIT is a detection rule that scans files, emails, and chats to spot specific kinds of sensitive data—like ID numbers, payment cards, or secrets—so Purview knows what to protect.
 
-SIT is used in
-1.DLP policies
-2.Sensitivity Labels
-3.Insider risk management
-4.Communication compliance
-5.Auto-labeling policies
-6.Microsoft Priva
+SIT is used in<br>
+1.DLP policies<br>
+2.Sensitivity Labels<br>
+3.Insider risk management<br>
+4.Communication compliance<br>
+5.Auto-labeling policies<br>
+6.Microsoft Priva<br>
+
 
