@@ -24,4 +24,7 @@ SIT is used in<br>
 
 <a href="https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about">SIT Short Video</a>
 
+![](/Images/task1.png)
+Task 1 Lab steps
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex01_Sensitive_Information_Types.html">Lab1</a>
 
