@@ -1,4 +1,5 @@
 ### Applied Skills for Microsoft-Purview 
+
 ![](/Images/task.png)<br>
 
 #### Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview
@@ -115,8 +116,11 @@ Confirm the parent-child structure, scopes, header, encryption, permissions, and
 #### Publish the labels to the intended users.
 Create or update a label policy that includes Private and its sublabels, and assign it to the appropriate users or groups. This makes the labels available for people to apply in supported apps.
 
-### Test 3 "Create and assign an auto-labeling policy"
-Below steps shows how auto labeling can be create and assign. While doing task in Applied skill new to create policy and assign the label as per the task requirement.
-<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex02_Sensitivity_Labels.html#task-5--configure-auto-labeling">Configure auto-labeling</a>
+## Test 3 "Create and assign an auto-labeling policy"
+Below steps shows how auto labeling can be created and assign. While doing task in Applied skill to create policy and assign the label follow the details as per the task requirement.<br>
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex02_Sensitivity_Labels.html#task-5--configure-auto-labeling">Lab Configure auto-labeling</a>
 
 
+## Test 4 "Create a DLP policy"
+Below steps shows how dlp policy be created and assign. While doing task in Applied skill to create dlp policy  follow the details as per the task requirement.<br>
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex03_DLP_policies.html#task-1--create-a-dlp-policy-in-simulation-mode">Lab DLP Policy</a>
