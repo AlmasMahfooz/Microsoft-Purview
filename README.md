@@ -1,17 +1,26 @@
 ### Applied Skills for Microsoft-Purview 
-
+![](/Images/task.png)<br>
 
 #### Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview
 <a href="https://learn.microsoft.com/en-us/credentials/applied-skills/implement-information-protection-and-data-loss-prevention-by-using-microsoft-purview/">Applied Skill</href>
 
-
 ###  Performance by task
-Create a custom sensitive information type<br>
-Create and publish a sensitivity label<br>
-Create and assign an auto-labeling policy<br>
-Create a DLP policy<br>
+1.Create a custom sensitive information type<br>
+2.Create and publish a sensitivity label<br>
+3.Create and assign an auto-labeling policy<br>
+4.Create a DLP policy<br>
 
-### Create a custom sensitive information type (SIT)
+To prepare for this Applied Skill there are 4 labs provided by microsoct
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/"> Lab Exercises</href>
+Exercise 0 - Prepare your environment for administration	
+Exercise 1 - Create a custom sensitive information type	
+Exercise 2 - Create and publish a sensitivity label	
+Exercise 3 - Create a data loss prevention (DLP) policy	
+
+For Applied Skill Exercise 2 is break into two separate task 2 and 3.
+
+
+### 1.Create a custom sensitive information type (SIT)
 SIT is a detection rule that scans files, emails, and chats to spot specific kinds of sensitive data—like ID numbers, payment cards, or secrets—so Purview knows what to protect.
 
 SIT is used in<br>
@@ -22,12 +31,11 @@ SIT is used in<br>
 5.Auto-labeling policies<br>
 6.Microsoft Priva<br>
 
-<a href="https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about">SIT Short Video</a>
+<a href="https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about">SIT Short Video</a><br>
 <a href="https://www.youtube.com/watch?v=tVTTUgNP4NY">Custom SIT creation</a>
 
-![](/Images/task.png)<br>
 
-Task "**Create a custom sensitive information type**"  Lab steps<br>
+## Task 1 "**Create a custom sensitive information type**"  Lab steps<br>
 <a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex01_Sensitive_Information_Types.html">Lab 1</a>
 
 #### Open Microsoft Purview.
@@ -57,7 +65,7 @@ Set the pattern’s confidence level to Medium. This balances match accuracy and
 #### Save and test the sensitive information type.
 Review all settings, save SIT1, and test it with text containing a dictionary word and Func_ssn value. The text should match only when both elements are within 200 characters.
 
-### Test
+## Test
 Use synthetic test text only—don’t paste anyone’s real SSN into the test.
 
 Open SIT1 and choose its test option. In Microsoft Purview, open the sensitive information type you created and select Test (the exact button or menu label may vary). This lets you check the pattern against sample text without using it to scan real content.
