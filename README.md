@@ -75,31 +75,31 @@ Task "**Create and publish a label**"  Lab steps<br>
 
 Create a sensitivity-label hierarchy in Microsoft Purview with Private as the top-level label and Internal and External as its sublabels. Internal should add a centered “internal private” header to documents. External should encrypt content, prevent recipients from editing it, and expire access after 14 days. Both sublabels should apply to emails and files.
 
-Steps
+#### Steps
 Open the sensitivity-label settings.
 In the Microsoft Purview portal, go to Solutions > Information Protection > Sensitivity labels and choose Create a label. This is where you define labels and their protection settings.
 
-Create the parent label, Private.
+#### Create the parent label, Private.
 Enter Private as the label name and set its priority to the highest level required by your organization. This creates the top level under which the more specific labels will be organized.
 
-Choose the label’s scope.
+#### Choose the label’s scope.
 Enable Files and Emails when asked what the label applies to. This makes the label available for both document and email content.
 
-Create the Internal sublabel.
+#### Create the Internal sublabel.
 Add Internal under Private. In its content-marking settings, add the header text internal private and set its position to center; this visibly marks documents labeled Internal.
 
-Create the External sublabel.
+#### Create the External sublabel.
 Add External under Private, keeping Files and Emails in its scope. Configure its protection settings so the content is encrypted and recipients have Viewer (read-only) permissions, which prevents them from changing the protected content.
 
-Set access expiration to 14 days.
+#### Set access expiration to 14 days.
 In the External label’s encryption or access settings, set user access to expire two weeks after the label is applied. This limits how long recipients can open the protected content.
 
-Require authenticated, signed-in users.
+#### Require authenticated, signed-in users.
 Configure access so recipients must authenticate with a supported account and sign in to view the content; don’t allow anonymous access. The exact wording of these options can vary in the portal.
 
-Review and create the labels.
+#### Review and create the labels.
 Confirm the parent-child structure, scopes, header, encryption, permissions, and expiration, then save the labels. This applies the configuration in Purview, but users may not see the labels in Office apps until they are published through a sensitivity-label policy.
 
-Publish the labels to the intended users.
+#### Publish the labels to the intended users.
 Create or update a label policy that includes Private and its sublabels, and assign it to the appropriate users or groups. This makes the labels available for people to apply in supported apps.
 
