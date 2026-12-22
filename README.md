@@ -1,6 +1,6 @@
 ### Applied Skills for Microsoft-Purview 
 
-![](/Images/task.png) &ensp; ![](/Images/passed.png)
+ &ensp; ![](/Images/passed.png)
 
 #### Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview
 <a href="https://learn.microsoft.com/en-us/credentials/applied-skills/implement-information-protection-and-data-loss-prevention-by-using-microsoft-purview/">Applied Skill</href>
@@ -118,7 +118,14 @@ Confirm the parent-child structure, scopes, header, encryption, permissions, and
 #### Publish the labels to the intended users.
 Create or update a label policy that includes Private and its sublabels, and assign it to the appropriate users or groups. This makes the labels available for people to apply in supported apps.
 
-![](/Images/sensitivity labels.png)
+![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/sensitivity%20labels.png) <br>
+![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/Sensitivity%20Label%20group.png) <br>
+
+![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/create%20pattern.png) <br>
+
+![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/content%20marking.png) <br>
+
+![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/AutoLabeling.png) <br>
 
 ## Test 3 "Create and assign an auto-labeling policy"
 Below steps shows how auto labeling can be created and assign. While doing task in Applied skill to create policy and assign the label follow the details as per the task requirement.<br>
