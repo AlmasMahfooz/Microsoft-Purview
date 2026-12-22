@@ -37,6 +37,7 @@ SIT is used in<br>
 
 
 ## Task 1 "**Create a custom sensitive information type**"  Lab steps<br>
+below link provide detailed steps for the process of custom sensitivity information typr creation.<br>
 <a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex01_Sensitive_Information_Types.html">Lab 1</a>
 
 #### Open Microsoft Purview.
@@ -80,7 +81,8 @@ Try a sample without a keyword. For example: Test record: 123-45-6789. It should
 If the positive example doesn’t match, check that Dictionary1 contains the words exactly as intended, Func_ssn is configured as the supporting element, and the pattern was saved.
 
 
-Task "**Create and publish a label**"  Lab steps<br>
+## Task 2 "**Create and publish a label**"  Lab steps<br>
+Below link provide the example of label creation and while doing Applied skill these steps will be a good reference point to complete a task.    <br>
 <a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex02_Sensitivity_Labels.html">Lab 2</a>
 
 Create a sensitivity-label hierarchy in Microsoft Purview with Private as the top-level label and Internal and External as its sublabels. Internal should add a centered “internal private” header to documents. External should encrypt content, prevent recipients from editing it, and expire access after 14 days. Both sublabels should apply to emails and files.
@@ -112,4 +114,9 @@ Confirm the parent-child structure, scopes, header, encryption, permissions, and
 
 #### Publish the labels to the intended users.
 Create or update a label policy that includes Private and its sublabels, and assign it to the appropriate users or groups. This makes the labels available for people to apply in supported apps.
+
+### Test 3 "Create and assign an auto-labeling policy"
+Below steps shows how auto labeling can be create and assign. While doing task in Applied skill new to create policy and assign the label as per the task requirement.
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex02_Sensitivity_Labels.html#task-5--configure-auto-labeling">Configure auto-labeling</a>
+
 
