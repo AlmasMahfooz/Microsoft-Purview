@@ -12,7 +12,7 @@
 
 To prepare for this Applied Skill there are 4 labs provided by microsoct<br>
 
-<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/"> Lab Exercises</href>
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/"> Lab Exercises</href><br>
 Exercise 0 - Prepare your environment for administration	<br>
 Exercise 1 - Create a custom sensitive information type	<br>
 Exercise 2 - Create and publish a sensitivity label	<br>
