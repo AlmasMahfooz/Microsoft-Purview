@@ -125,13 +125,14 @@ Create or update a label policy that includes Private and its sublabels, and ass
 
 ![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/content%20marking.png) <br>
 
-![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/AutoLabeling.png) <br>
 
 ## Test 3 "Create and assign an auto-labeling policy"
 Below steps shows how auto labeling can be created and assign. While doing task in Applied skill to create policy and assign the label follow the details as per the task requirement.<br>
-<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex02_Sensitivity_Labels.html#task-5--configure-auto-labeling">Lab Configure auto-labeling</a>
+<a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex02_Sensitivity_Labels.html#task-5--configure-auto-labeling">Lab Configure auto-labeling</a><br>
 
+![](https://github.com/AlmasMahfooz/Microsoft-Purview/blob/main/Images/AutoLabeling.png) <br>
 
 ## Test 4 "Create a DLP policy"
 Below steps shows how dlp policy be created and assign. While doing task in Applied skill to create dlp policy  follow the details as per the task requirement.<br>
 <a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/Instructions/Labs/LAB_Ex03_DLP_policies.html#task-1--create-a-dlp-policy-in-simulation-mode">Lab DLP Policy</a>
+<br>
