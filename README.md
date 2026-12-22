@@ -10,12 +10,13 @@
 3.Create and assign an auto-labeling policy<br>
 4.Create a DLP policy<br>
 
-To prepare for this Applied Skill there are 4 labs provided by microsoct
+To prepare for this Applied Skill there are 4 labs provided by microsoct<br>
+
 <a href="https://microsoftlearning.github.io/SC-5003_Information-protection-and-Data-Loss-Prevention/"> Lab Exercises</href>
-Exercise 0 - Prepare your environment for administration	
-Exercise 1 - Create a custom sensitive information type	
-Exercise 2 - Create and publish a sensitivity label	
-Exercise 3 - Create a data loss prevention (DLP) policy	
+Exercise 0 - Prepare your environment for administration	<br>
+Exercise 1 - Create a custom sensitive information type	<br>
+Exercise 2 - Create and publish a sensitivity label	<br>
+Exercise 3 - Create a data loss prevention (DLP) policy	<br>
 
 For Applied Skill Exercise 2 is break into two separate task 2 and 3.
 
