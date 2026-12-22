@@ -1,6 +1,6 @@
 ### Applied Skills for Microsoft-Purview 
 
-![](/Images/task.png)<br>
+![](/Images/task.png) &ensp; ![](/Images/passed.png)
 
 #### Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview
 <a href="https://learn.microsoft.com/en-us/credentials/applied-skills/implement-information-protection-and-data-loss-prevention-by-using-microsoft-purview/">Applied Skill</href>
@@ -68,6 +68,8 @@ Set the pattern’s confidence level to Medium. This balances match accuracy and
 #### Save and test the sensitive information type.
 Review all settings, save SIT1, and test it with text containing a dictionary word and Func_ssn value. The text should match only when both elements are within 200 characters.
 
+![](/Images/SITs.png)
+
 ## Test
 Use synthetic test text only—don’t paste anyone’s real SSN into the test.
 
@@ -115,6 +117,8 @@ Confirm the parent-child structure, scopes, header, encryption, permissions, and
 
 #### Publish the labels to the intended users.
 Create or update a label policy that includes Private and its sublabels, and assign it to the appropriate users or groups. This makes the labels available for people to apply in supported apps.
+
+![](/Images/sensitivity labels.png)
 
 ## Test 3 "Create and assign an auto-labeling policy"
 Below steps shows how auto labeling can be created and assign. While doing task in Applied skill to create policy and assign the label follow the details as per the task requirement.<br>
