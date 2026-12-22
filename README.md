@@ -23,6 +23,7 @@ SIT is used in<br>
 6.Microsoft Priva<br>
 
 <a href="https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about">SIT Short Video</a>
+<a href="https://www.youtube.com/watch?v=tVTTUgNP4NY">Custom SIT creation</a>
 
 ![](/Images/task.png)<br>
 
