@@ -7,8 +7,8 @@
 
 ###  Performance by task
 Create a custom sensitive information type<br>
-Create and assign an auto-labeling policy<br>
 Create and publish a sensitivity label<br>
+Create and assign an auto-labeling policy<br>
 Create a DLP policy<br>
 
 ### Create a custom sensitive information type (SIT)
