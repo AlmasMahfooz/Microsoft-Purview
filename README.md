@@ -1,3 +1,4 @@
+
 ### Applied Skills for Microsoft-Purview 
 
  &ensp; ![](/Images/passed.png)
